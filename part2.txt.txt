@@ -1,0 +1,36 @@
+
+
+1.  Websites I Use Regularly & One That Is Well-Designed
+
+My everyday browsing is primarily focused on developers. For tutorials and tech content, I frequently visit YouTube; for files and communication, Google Drive and Gmail; for AI-assisted coding and research, Claude.ai; for version control, GitHub; for deployments, Netlify and Vercel; for the developer community, X/Twitter; and for AI-powered frontend scaffolding, Lovable. I also frequently use the Techy Jaunt Assignment Portal to turn in assignments.
+
+
+
+
+
+GitHub is the most well-designed of these. While maintaining a clear and consistent interface, it handles a great deal of technical complexity, including repositories, pull requests, CI/CD pipelines, bugs, and security policies. Its information structure is what sets it apart: the most crucial context (code, branches, deployment progress) is always displayed right away without overpowering the user. Every repository has consistent navigation, which lessens the mental strain of switching between several projects every day. GitHub is also excellent at providing feedback; progress indicators clearly convey every activity, from a failed deployment to a merged pull request. It is essential because of its depth and clarity.
+
+
+
+
+
+
+
+
+
+
+
+2.  What I Am Hoping to Build by the End of This Cohort
+I want to develop a sophisticated frontend application that goes beyond simple CRUD by the end of this cohort. In particular, I'm working on a cinematic trading dashboard, which is a cryptocurrency-focused online application that combines community chat, on-chain wallet integration, and real-time market data. The project is now in staging and partially deployed on Vercel; however, my objective is to rework it with strong foundations for system design, apply an appropriate React component architecture, and incorporate cutting-edge features like role-based access and on-chain messaging. I want this to be something I can show a prospective client or company with assurance as proof of technical thought at the production level.
+
+
+
+
+
+
+3.  What Excites Me — and What Makes Me Nervous — About Frontend Development
+Frontend system design is what most excites me. It is truly exciting to consider state management at scale, design scalable component systems, and make thoughtful choices regarding accessibility and performance. Additionally, I adore the nexus between engineering and design—tools like Figma, Lovable, and Claude Code. 
+enable simultaneous technical and visual iteration, which seems to be the way applications will be developed in the future.
+Complexity is what both intrigues and unnerves me. Scaffolding a beautiful user interface is simple, but it takes a depth of understanding that I know I am still developing to understand why certain architectural decisions are made, such as when to lift state, how to create APIs that scale with a frontend, and how to minimize re-render bottlenecks. I am also aware that whereas AI technologies like Lovable might greatly speed up development, they may conceal fundamental knowledge gaps. This cohort, I want to close those gaps, so the technologies enhance rather than replace my way of thinking.
+.
+

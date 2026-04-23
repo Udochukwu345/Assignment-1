@@ -1,0 +1,23 @@
+The first thing I noticed about YouTube's homepage was how heavily component-based the HTML structure is. Every video thumbnail card is wrapped in a custom element called <ytd-rich-item-renderer>, which is a Web Component specific to YouTube's in-house framework. This indicates that YouTube does not use a standard framework like React or Vue for its public frontend; instead, Google built their own. I also noticed that every thumbnail image has a carefully structured <img> tag with both a src attribute and an alt attribute that contains the video title, which is crucial for accessibility and search engine optimization.
+The thing that shocked me the most was discovering dozens of <template> tags hidden in the DOM. YouTube loads content so fast without requiring a full page refresh because JavaScript activates these inactive HTML blocks on demand. I became aware of how much engineering goes into what appears to be a straightforward grid of thumbnails when I saw the size of nested elements for just one video card.
+
+
+
+
+
+
+Upon examining my GitHub repository site, I discovered something intriguing: GitHub employs a combination of dynamically inserted material and server-rendered HTML. GitHub loads quickly and performs well on search engines because the first page load offers fully formed HTML, including the file tree, README, and commit history all in the code. Additionally, I discovered that the <meta> tags in the <head> portion contained structured Open Graph data, which is what creates the rich preview cards that appear when a GitHub link is shared on social media platforms like LinkedIn or X.
+
+The use of data-* properties on numerous elements, such as data-target and data-action, which GitHub utilizes internally to wire up JavaScript behavior without incorporating logic into class names, was one aspect that caught my attention. Additionally, I saw a number of HTML comments that were used as markers to divide different parts of the produced template, giving me an idea of how their backend templating system is structured.
+
+
+
+
+
+
+Site 3: Aivoso (aivoso.com)
+Examining the Aivoso webpage was an excellent way to learn about the internal workings of contemporary learning systems. The navigation bar caught my attention right away. Each menu item, such as Courses, Wallet, AI Assistants, and Certificates, is constructed as a <nav> element that has an unordered list (<ul>) of anchor (<a>) tags.
+
+ This is an accessible and semantic method of organizing navigation menus. The pagination dots at the top of the page are presented as <span> elements managed by JavaScript classes that switch between active and inactive states instead of being distinct pages, which caught my attention as well.
+
+Because of its own isolated <div> with a high z-index CSS value, the "Ask Voso" floating button in the bottom-left corner is always visible above all other content. Additionally, I observed that the site's dark theme is controlled by CSS custom properties (variables) defined on the :root selector, such as --background-color and --text-primary. This means that, instead of rewriting hundreds of CSS rules, the entire color scheme can be changed from dark to light mode by simply altering a few variable values.
